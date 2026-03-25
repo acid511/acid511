@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/acid511?tab=repositories"><picture><img align="" height='150px' src="https://beautiful-github-homepage.vercel.app/api?username=acid511&hide_title=true&show_icons=true&theme=dark&include_all_commits=true" /></picture></a>
-  <a href="https://github.com/acid511?tab=repositories"><picture><img align="" height='150px' src="https://beautiful-github-homepage.vercel.app/api/top-langs/?username=acid511&hide_title=false&layout=compact&theme=dark&count_private=true" /></picture></a>
+  <!-- <a href="https://github.com/acid511?tab=repositories"><picture><img align="" height='150px' src="https://beautiful-github-homepage.vercel.app/api/top-langs/?username=acid511&hide_title=false&layout=compact&theme=dark&count_private=true" /></picture></a> -->
 </p>
 
 ## Languages and Tools
